@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class LoanApproval {
     public static void main(String[] args) {
-
+        
         Scanner sc = new Scanner(System.in);
 
         int creditScore = sc.nextInt();
