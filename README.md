@@ -9,3 +9,5 @@
 ## Day 2
 1. Loan Approval
 2. Quadratic Equations
+3. Hotel Tariff
+4. Rectangle Overlap
