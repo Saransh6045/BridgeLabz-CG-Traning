@@ -5,3 +5,7 @@
 2. Freight Tariff
 3. Next Day Calculator
 4. Clock Angle
+
+## Day 2
+1. Loan Approval
+2. Quadratic Equations
