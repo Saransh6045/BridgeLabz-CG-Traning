@@ -1,5 +1,4 @@
 package Day_3;
-
 import java.util.Scanner;
 
 public class Thermostat {
@@ -16,6 +15,7 @@ public class Thermostat {
         String seasonName;
         String mode;
 
+        //Core logic
         if (season == 'S') {
 
             seasonName = "Summer";
