@@ -11,3 +11,14 @@
 2. Quadratic Equations
 3. Hotel Tariff
 4. Rectangle Overlap
+
+## Day 3
+1. Thermostat
+2. BitwiseAND
+3. Percentage_PointScore
+4. Water Bill
+
+## Day 4
+1. CoinExchange
+2. Train Arrival
+3. Parcel Delievery
