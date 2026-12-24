@@ -22,3 +22,13 @@
 1. CoinExchange
 2. Train Arrival
 3. Parcel Delievery
+
+## Day 5
+1. SpiralClockwise
+2.
+3.
+4.
+5.
+6.
+7.
+8. MaxStreak
