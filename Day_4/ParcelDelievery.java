@@ -1,6 +1,4 @@
 package Day_4;
-
-
 import java.util.Scanner;
 
 class ParcelPriority {
